@@ -1,0 +1,11 @@
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+}
+.categories {
+    margin-bottom: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
