@@ -20,6 +20,8 @@ const data = [
   {id: 10, alt:"Szczeniak", filename: "obraz11.jpg", category:2, downloads: 12},
   {id: 11, alt:"Garbus", filename: "obraz12.jpg", category:3, downloads: 321}
 ];
+
+
   return (
     <>
       <Galeria data={data}/>
